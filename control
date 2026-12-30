@@ -1,0 +1,13 @@
+Package: com.123bnb.calenhance
+Name: CalEnhance
+Version: 0.2.5
+Architecture: iphoneos-arm64e
+Description: 日历年视图增强：农历下方节假日/节气第二行 + 事件灰点下移。所有字号/高度/宽度/偏移/颜色在系统设置插件页自由调整。
+ .
+ 0.2.5：今天格红色实心圆改为竖向胶囊（高度可调），数字/农历/节假日三行都在胶囊内不再被裁；今天格节日/节气/分隔符颜色独立可调，不再固定白色。
+ .
+ 0.2.4 修复颜色格子全部显示红色的问题：三个颜色分别读取各自默认值与偏好，可独立点选。普通格与今天格字号/高度/宽度/顶部偏移独立可调，灰点下移量可调；改动即时生效，必要时点「重启日历」全量刷新。
+Maintainer: 123bnb
+Author: 123bnb
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
