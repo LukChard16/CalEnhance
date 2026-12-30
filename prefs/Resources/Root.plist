@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>日历年视图农历下方的节假日/节气第二行增强。改完点右上角「重启日历」立即生效。</string>
+			<key>label</key><string>CalEnhance 0.2.5</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>enabled</string>
+			<key>label</key><string>启用 CalEnhance</string>
+		</dict>
+
+		<!-- 普通格文字布局 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>普通日期格第二行。农历实测约 10pt；想同字号把字号调到 10。顶部偏移越大=越往下、离农历下划线越远。</string>
+			<key>label</key><string>普通格 · 文字布局</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>9.0</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>fontSize</string>
+			<key>label</key><string>字号</string>
+			<key>min</key><real>6.0</real><key>max</key><real>16.0</real>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>10.7</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>height</string>
+			<key>label</key><string>高度</string>
+			<key>min</key><real>8.0</real><key>max</key><real>20.0</real>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>64.0</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>width</string>
+			<key>label</key><string>宽度</string>
+			<key>min</key><real>30.0</real><key>max</key><real>100.0</real>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>14.2</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>topOverlay</string>
+			<key>label</key><string>顶部偏移</string>
+			<key>min</key><real>0.0</real><key>max</key><real>40.0</real>
+		</dict>
+
+		<!-- 今天格文字布局 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>今天的红色实心圆改为竖向胶囊，数字/农历/节假日三行都在胶囊内，不再被裁切。高度越大胶囊越长。</string>
+			<key>label</key><string>今天格 · 竖向胶囊</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>todayCapsule</string>
+			<key>label</key><string>竖向胶囊</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>60.0</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>todayCapsuleHeight</string>
+			<key>label</key><string>胶囊高度</string>
+			<key>min</key><real>45.0</real><key>max</key><real>85.0</real>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>capsuleShowToday</string>
+			<key>label</key><string>胶囊内显示农历</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>8.5</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>fontCircle</string>
+			<key>label</key><string>第二行字号</string>
+			<key>min</key><real>6.0</real><key>max</key><real>16.0</real>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>10.7</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>heightCircle</string>
+			<key>label</key><string>高度</string>
+			<key>min</key><real>8.0</real><key>max</key><real>20.0</real>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>46.0</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>widthCircle</string>
+			<key>label</key><string>宽度</string>
+			<key>min</key><real>30.0</real><key>max</key><real>80.0</real>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>34.6</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>topCircle</string>
+			<key>label</key><string>顶部偏移</string>
+			<key>min</key><real>20.0</real><key>max</key><real>45.0</real>
+		</dict>
+
+		<!-- 灰点 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>事件灰点整体下移量（pt）。默认 3，避开农历下划线；设 0 恢复原位。</string>
+			<key>label</key><string>事件灰点</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEStepperCell</string>
+			<key>default</key><real>3.0</real>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>dotOffsetY</string>
+			<key>label</key><string>下移量</string>
+			<key>min</key><real>0.0</real><key>max</key><real>15.0</real>
+		</dict>
+
+		<!-- 颜色 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>普通格配色。今天格深底强制白字，不受此项影响。分隔线颜色只作用于「/」。</string>
+			<key>label</key><string>颜色</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEColorCell</string>
+			<key>reuseIdentifier</key><string>CEColorCell_holidayColor</string>
+			<key>default</key><string>red</string>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>holidayColor</string>
+			<key>label</key><string>节日颜色</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEColorCell</string>
+			<key>reuseIdentifier</key><string>CEColorCell_termColor</string>
+			<key>default</key><string>green</string>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>termColor</string>
+			<key>label</key><string>节气颜色</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEColorCell</string>
+			<key>reuseIdentifier</key><string>CEColorCell_sepColor</string>
+			<key>default</key><string>secondary</string>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>sepColor</string>
+			<key>label</key><string>分隔符颜色</string>
+		</dict>
+		<!-- 今天格（胶囊）文字颜色，独立于普通格；默认白保证红底可读 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>今天红色胶囊内的文字颜色。默认白，可改成任意色；不影响普通格。</string>
+			<key>label</key><string>今天格 · 颜色</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEColorCell</string>
+			<key>reuseIdentifier</key><string>CEColorCell_todayHolidayColor</string>
+			<key>default</key><string>white</string>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>todayHolidayColor</string>
+			<key>label</key><string>今天·节日颜色</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEColorCell</string>
+			<key>reuseIdentifier</key><string>CEColorCell_todayTermColor</string>
+			<key>default</key><string>white</string>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>todayTermColor</string>
+			<key>label</key><string>今天·节气颜色</string>
+		</dict>
+		<dict>
+			<key>cellClass</key><string>CEColorCell</string>
+			<key>reuseIdentifier</key><string>CEColorCell_todaySepColor</string>
+			<key>default</key><string>white</string>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>todaySepColor</string>
+			<key>label</key><string>今天·分隔符颜色</string>
+		</dict>
+
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>bold</string>
+			<key>label</key><string>文字加粗</string>
+		</dict>
+
+		<!-- 行为 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>label</key><string>行为</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>showTwo</string>
+			<key>label</key><string>同日显示两条</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>dedup</string>
+			<key>label</key><string>清明去重</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>default</key><true/>
+			<key>defaults</key><string>com.123bnb.calenhance</string>
+			<key>key</key><string>refreshButton</string>
+			<key>label</key><string>显示刷新按钮</string>
+		</dict>
+
+		<!-- 关于 -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>footerText</key><string>CalEnhance 0.2.5 · by 123bnb
+农历/节假日第二行 + 事件灰点下移。参数即改即得，重启日历全量生效。</string>
+			<key>label</key><string>关于</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>CalEnhance</string>
+</dict>
+</plist>
